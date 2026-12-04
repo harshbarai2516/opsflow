@@ -89,7 +89,7 @@ export default function LoginPage() {
                 htmlFor="password"
                 className="mb-2 block text-sm font-medium text-slate-300"
               >
-                Demo@12345
+                Password
               </label>
 
               <input
@@ -99,7 +99,7 @@ export default function LoginPage() {
                 onChange={(event) =>
                   setPassword(event.target.value)
                 }
-                placeholder="Enter your password"
+                placeholder="Demo@12345"
                 required
                 className="w-full rounded-lg border border-slate-700 bg-slate-800 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-blue-500"
               />
