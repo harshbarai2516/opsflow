@@ -2,6 +2,7 @@ import { prisma } from "../lib/prisma.js";
 import { hashPassword } from "../utils/password.js";
 import jwt from "jsonwebtoken";
 import { comparePassword } from "../utils/password.js";
+
 export async function registerUser(req, res) {
     try {
         const { email, password } = req.body;

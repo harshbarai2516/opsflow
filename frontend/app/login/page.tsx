@@ -78,7 +78,7 @@ export default function LoginPage() {
                 onChange={(event) =>
                   setEmail(event.target.value)
                 }
-                placeholder="you@example.com"
+                placeholder="manager@opsflow.demo"
                 required
                 className="w-full rounded-lg border border-slate-700 bg-slate-800 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-blue-500"
               />
@@ -89,7 +89,7 @@ export default function LoginPage() {
                 htmlFor="password"
                 className="mb-2 block text-sm font-medium text-slate-300"
               >
-                Password
+                Demo@12345
               </label>
 
               <input
