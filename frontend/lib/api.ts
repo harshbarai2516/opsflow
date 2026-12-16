@@ -49,6 +49,15 @@ export async function loginUser(
   });
 }
 
+export async function logoutUser() {
+  return apiRequest("/api/auth/logout", {
+    method: "POST",
+  });
+}
+
+export async function getCurrentUser() {
+  return apiRequest("/api/auth/me");
+}
 
 /* =========================
    EMPLOYEES
