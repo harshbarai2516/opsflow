@@ -575,7 +575,19 @@ export default function Home() {
             © 2026 OpsFlow. Simplifying business operations.
           </p>
 
-         
+          <div className="flex gap-6 text-xs font-medium text-[#69766E]">
+            <a
+              href="https://github.com/harshbarai2516/opsflow"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-[#174B39]"
+            >
+              GitHub
+            </a>
+            <Link href="/login" className="hover:text-[#174B39]">
+              Login →
+            </Link>
+          </div>
         </div>
       </footer>
     </main>
